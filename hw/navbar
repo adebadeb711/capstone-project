@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Navbar for Restaurant</title>
+        <style>
+            body {
+                margin:0;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: rgb(216, 192, 157);
+            }
+            .topnav {
+                overflow:hidden;
+                background-color: #ffffff00;
+            }
+            .topnav a {
+                float:left;
+                color: #ffffff;
+                text-align: center;
+                padding: 14px 16px;
+                text-decoration: none;
+                font-size: 17px;
+            }
+            .topnav a:hover {
+                background-color: #98be88;
+                color: rgb(255, 255, 255);
+            }
+            .topnav a.active {
+                background-color: #80ac87;
+                color: rgb(255, 255, 255);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active" href="#home"><strong>Los Pojos Hermanos</strong>(the best chicken in the east!)</a>
+            <a href="#"><strong>Menu</strong></a>
+            <a href="#"><strong>Our sources</strong></a>
+            <a href="#"><strong>About us</strong></a>
+        </div>
+
+    </body>
+</html>
